@@ -26,7 +26,7 @@ VALUES ('$product_name', '$product_detail', '$actual_price', '$sell_price', '$di
 
 if ($conn->query($sql) === TRUE) {
 //   echo "New record created successfully";
-    echo "<script>alert('Signup successful!'); window.location.href='http://localhost/Medicien/retrieve_data.php';</script>";
+    echo "<script>alert('Signup successful!'); window.location.href='http://localhost/project/Medicine/retrieve_data.php';</script>";
 
 } else {
   echo "Error: " . $sql . "<br>" . $conn->error;

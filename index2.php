@@ -29,8 +29,8 @@
             <ul > <a class="tag" href="http://localhost/project/Medicine/index.php?uid=<?php echo $encrypted_uid; ?>">Animal Health-Care</a></ul>
             <ul > <a class="tag" href="http://localhost/project/soonAlert.php?uid=<?php echo $encrypted_uid; ?>">Stray Animal Conservation</a></ul>
             <ul > <a class="tag" href="http://localhost/project/soonAlert.php?uid=<?php echo $encrypted_uid; ?>">Habitat Preservation</a></ul>
-            <ul > <a class="tag" href="/">Support</a></ul>
-            <ul > <a class="tag" href="/">About-Us</a></ul>
+            <ul > <a class="tag" href="#">Support</a></ul>
+            <ul > <a class="tag" href="#">About-Us</a></ul>
         </div>
         <div >
             <img  class="flag" src="https://s.yimg.com/fz/api/res/1.2/a.Ab5Etcf1OW0RF0In.QDw--~C/YXBwaWQ9c3JjaGRkO2ZpPWZpdDtoPTI2MDtxPTgwO3c9MzMy/https://s.yimg.com/zb/imgv1/16676c2c-38d4-3f0a-8ddd-4a2ff804ed60/t_500x300" alt="">
@@ -99,7 +99,7 @@
             <div class=" content1 ">
                <p class=" para11">Prevent, Protect, Thrive </p> 
                <p class=" para12">For a Healthier Pet..</p>
-               <p class=" para13"> | <a class="key1" href="/">Regular Veterinary Check-ups</a> | <a class="key1" href="/">Proper Nutrition and Diet</a>  | <a class="key1" href="/">Monitoring health and mental well-being</a> <br>| <a class="key1" href="/">Emergency Care and First Aid</a></p>
+               <p class=" para13"> | <a class="key1" href="#">Regular Veterinary Check-ups</a> | <a class="key1" href="#">Proper Nutrition and Diet</a>  | <a class="key1" href="#">Monitoring health and mental well-being</a> <br>| <a class="key1" href="#">Emergency Care and First Aid</a></p>
             
             
                <div class=" info1">
@@ -119,7 +119,7 @@
             <div class=" content1 ">
                <p class=" para11">Give Them a Home,</p> 
                <p class=" para12"> They’ll Give You a Heart.</p>
-               <p class=" para13"> | <a class="key1" href="/">Adopting Saves Lives</a> | <a class="key1" href="/">Variety of Pets Available</a>  | <a class="key1" href="/">Adoption is Cost-Effective</a> <br>| <a class="key1" href="/">Adoption Supports the Community</a></p>
+               <p class=" para13"> | <a class="key1" href="#">Adopting Saves Lives</a> | <a class="key1" href="#">Variety of Pets Available</a>  | <a class="key1" href="#">Adoption is Cost-Effective</a> <br>| <a class="key1" href="#">Adoption Supports the Community</a></p>
 
 
                <div class=" info1">
@@ -140,7 +140,7 @@
              <div class=" content1 ">
                 <p class=" para11">Every Pet Deserves a Future</p> 
                 <p class=" para12"> Help and Protect Them!</p>
-                <p class=" para13"> | <a class="key1" href="/">Reducing Poaching and illegal Trade</a> | <a class="key1" href="/">Restoring Ecosystems</a>  | <a class="key1" href="/">Education and Awareness</a> <br>| <a class="key1" href="/">Community-Based Conservation and Scientific Research</a></p>      
+                <p class=" para13"> | <a class="key1" href="#">Reducing Poaching and illegal Trade</a> | <a class="key1" href="#">Restoring Ecosystems</a>  | <a class="key1" href="#">Education and Awareness</a> <br>| <a class="key1" href="#">Community-Based Conservation and Scientific Research</a></p>      
 
 
                 <div class=" info1">
@@ -162,7 +162,7 @@
             <div class=" content1 ">
                <p class=" para11">Be Their LifeLine</p> 
                <p class=" para12"> Donate to Protect Animals!</p>
-               <p class=" para13"> | <a class="key1" href="/">Donor Recognition</a> | <a class="key1" href="/">Easy Donation Process</a>  | <a class="key1" href="/">Process Transperency</a> <br>| <a class="key1" href="/">Animal Care Guidelines</a></p>      
+               <p class=" para13"> | <a class="key1" href="#">Donor Recognition</a> | <a class="key1" href="#">Easy Donation Process</a>  | <a class="key1" href="#">Process Transperency</a> <br>| <a class="key1" href="#">Animal Care Guidelines</a></p>      
 
 
                <div class=" info1">
@@ -181,7 +181,7 @@
          <div class=" content1 ">
            <p class=" para11">Every animals deserves a place,</p> 
            <p class=" para12"> Help protect their living space.</p>
-           <p class=" para13"> | <a class="key1" href="/">Importance of Habitat Conservation</a> | <a class="key1" href="/">Restoration of Damaged Habitats</a>  | <a class="key1" href="/">Human Impact and Responsibility</a> <br>| <a class="key1" href="/">Education and Awareness for Habitat Protection</a></p>      
+           <p class=" para13"> | <a class="key1" href="#">Importance of Habitat Conservation</a> | <a class="key1" href="#">Restoration of Damaged Habitats</a>  | <a class="key1" href="#">Human Impact and Responsibility</a> <br>| <a class="key1" href="#">Education and Awareness for Habitat Protection</a></p>      
 
 
             <div class=" info1">
@@ -214,11 +214,11 @@
             <img class="searchImg" src="magnifying-glass.png" alt="">   I'm here to   
         </ul>
         <ul class="options-list">
-            <ul class="option-item"> <a href="/">Adopt</a></ul>
-            <ul class="option-item"> <a href="/">Donate</a></ul>
-            <ul class="option-item"> <a href="/">Animal Health-Care</a></ul>
-            <ul class="option-item"> <a href="/">Stray Animal Conservation</a></ul>
-            <ul class="option-item"> <a href="/">Habitat Preservation</a></ul>
+            <ul class="option-item"> <a href="#">Adopt</a></ul>
+            <ul class="option-item"> <a href="#">Donate</a></ul>
+            <ul class="option-item"> <a href="#">Animal Health-Care</a></ul>
+            <ul class="option-item"> <a href="#">Stray Animal Conservation</a></ul>
+            <ul class="option-item"> <a href="#">Habitat Preservation</a></ul>
         </ul>
         <div class="last-text">
             <ul>// Find the best product for your Business</ul>
